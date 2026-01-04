@@ -134,11 +134,9 @@ These activities helped me develop empathy, patience, and a sense of responsibil
 <!-- add your photos below -->
 <!-- change url below with your image urls (inside  src='')-->
 
-- These are just placeholder (sample) images <!-- remove this line -->
-
 <div align="center">
 <img src="https://github.com/user-attachments/assets/da3155dd-c1d4-4b41-bc22-e9b53951dec1"  alt="Community Service Photo 1" width="30%">
-<img src="https://github.com/user-attachments/assets/3bc8092c-82bd-432b-b87a-e85941207c5e"  alt="Community Service Photo 2" width="30%">
+<img src="https://github.com/user-attachments/assets/3bc8092c-82bd-432b-b87a-e85941207c5e"   alt="Community Service Photo 2" width="30%">
 <img src="https://github.com/user-attachments/assets/b506227e-e9ce-4392-8e16-0bc96570cb3d" alt="Community Service Photo 3" width="30%">
 </div>
 
