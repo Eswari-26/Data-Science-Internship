@@ -79,27 +79,7 @@ During this internship, I gained strong practical knowledge in data science and 
  This project focuses on predicting the risk of heart stroke using machine learning techniques. A healthcare dataset containing demographic, lifestyle, and medical attributes was analyzed. Data preprocessing, exploratory data analysis, and class imbalance handling were performed. Machine learning models such as Logistic Regression and Random Forest were trained and evaluated. The project demonstrates how data-driven approaches can support early diagnosis and preventive healthcare.
 </p>
 <p>
-  <a href="<!-- Add link to full report -->" target="_blank"><strong>→ View Full Project Report</strong></a>
-</p>
-
-<!-- Project 2 -->
-<h3 id="project2">Project 2: <!-- Add Project Title --></h3>
-<p>
-  This project expanded on intermediate concepts and required integrating multiple components to build a more complete solution.
-  It enhanced understanding of UI/UX design, modular coding, and testing.
-</p>
-<p>
-  <a href="<!-- Add link to full report -->" target="_blank"><strong>→ View Full Project Report</strong></a>
-</p>
-
-<!-- Project 3 -->
-<h3 id="project3">Project 3: <!-- Add Project Title --></h3>
-<p>
-  The final project showcased the practical application of all concepts learned throughout the course.  
-  It required planning, building, optimizing, and documenting a complete real-world project.
-</p>
-<p>
-  <a href="<!-- Add link to full report -->" target="_blank"><strong>→ View Full Project Report</strong></a>
+  <a href="https://github.com/Eswari-26/Data-Science-Internship/blob/main/Early%20Heart%20Stroke%20Prediction%20Project%20Report.pdf" target="_blank"><strong>→ View Full Project Report</strong></a>
 </p>
 
 <hr style="height:1px; border-top:1px solid #ccc; width:80%;" />
@@ -108,41 +88,46 @@ During this internship, I gained strong practical knowledge in data science and 
 ## **References**
 
 - [Wikipedia](https://wikipedia.com)
-<!--you can add refrences over here in same syntax as above -->
+- [Kaggle Datasets](https://www.kaggle.com/datasets)
+- [Geeksforgeeks](https://www.geeksforgeeks.org/data-science/data-science-for-beginners)
 ---
 
 
 ## **Learnings from LST and SST**
 
 <!-- add your experiences over here -->
-> _This is a placeholder. Replace the text below with your personal learning from LST and SST sessions summary._
-LST and SST sessions helped me....
+Life Skills Training (LST) sessions helped me develop self-awareness, self-confidence, and emotional intelligence. These sessions encouraged me to understand my strengths and areas of improvement, manage stress effectively, and maintain a positive attitude during challenges. LST played an important role in shaping my mindset, discipline, and personal growth.
+
+Soft Skills Training (SST) sessions focused on improving my communication skills, teamwork, and professional behavior. Through these sessions, I learned how to present ideas clearly, interact confidently in professional environments, and understand industry expectations. SST helped me develop workplace readiness and prepared me to adapt to real-world industrial and organizational settings.
+
 ---
 
 ## **Community Services**
 
 <!-- add descreption in your own words -->
 
-During my internship period, I participated in multiple community-oriented activities .....<!-- add descreption in your own words -->
+During my internship period, I participated in community service activities that focused on social responsibility and environmental awareness. I took part in a tree plantation drive, where I planted saplings and learned the importance of protecting the environment. I also helped elder citizens by assisting them with simple daily tasks and offering support when required.
+
+These activities helped me develop empathy, patience, and a sense of responsibility towards society. They taught me that contributing to the community, even in small ways, creates a positive impact and helps in personal growth alongside professional development
 
 ### **Activities Involved**
-<!-- add the location where you given -->
+<!-- SVSCT Blood Bank Tirupati -->
 - **Blood Donation** – Donated blood and supported basic assistance tasks during the camp.
   
- <!-- add the location where you have panted -->
+ <!-- SPMVV Tirupati -->
 - **Tree Plantation Drive** – Participated by planting trees and contributing to environmental improvement.
 
-  <!-- add the location where you helped -->
+  <!-- VK Puram Tirupati -->
 - **Helping Elder Citizens** – Assisted two elderly individuals with simple daily tasks and provided support where needed. 
 
 <!-- you can write impacts according to your experience in your words-->
 
 ### **Impact / Contribution**
 
-- Helped create a supportive environment during the blood donation camp. <!-- add the location where you given -->
-- Actively participated in promoting a greener and cleaner surroundings.
-- Offered personal assistance to elder citizens, strengthening community bonds.
-- Improved skills in communication, coordination, and social responsibility.
+- Helped create a supportive environment during the blood donation camp. <!-- SVSCT Blood Bank Tirupati  -->
+- Supported environmental sustainability through active involvement in plantation activities.
+- Provided physical and emotional assistance to senior citizens, strengthening community bonds.
+- Developed empathy, communication skills, and a strong sense of social responsibility.
 
 ### **Photos**
 
@@ -152,9 +137,9 @@ During my internship period, I participated in multiple community-oriented activ
 - These are just placeholder (sample) images <!-- remove this line -->
 
 <div align="center">
-<img src="https://media.licdn.com/dms/image/v2/D561FAQEJNBia4UCa5w/feedshare-document-images_800/B56Zm5b6SJJkAg-/1/1759752731458?e=1766016000&v=beta&t=7GABy91-0FNbir386wPdJ-Grr385JzS3tR5LQIw1CWg" alt="Community Service Photo 1" width="30%">
-<img src="https://media.licdn.com/dms/image/v2/D561FAQEJNBia4UCa5w/feedshare-document-images_800/B56Zm5b6SJJkAg-/2/1759752731458?e=1766016000&v=beta&t=6RfJQWWqlQUPcCvDnQNW7kR6yf7w-wPDsIPxum409ck" alt="Community Service Photo 2" width="30%">
-<img src="https://media.licdn.com/dms/image/v2/D561FAQEJNBia4UCa5w/feedshare-document-images_800/B56Zm5b6SJJkAg-/3/1759752731458?e=1766016000&v=beta&t=yWaunKdRdLUKBLbmM3UjRYYz-_GSCfWEQ3_R7dW0xLM" alt="Community Service Photo 3" width="30%">
+<img src="https://github.com/user-attachments/assets/da3155dd-c1d4-4b41-bc22-e9b53951dec1"  alt="Community Service Photo 1" width="30%">
+<img src="https://github.com/user-attachments/assets/3bc8092c-82bd-432b-b87a-e85941207c5e"  alt="Community Service Photo 2" width="30%">
+<img src="https://github.com/user-attachments/assets/b506227e-e9ce-4392-8e16-0bc96570cb3d" alt="Community Service Photo 3" width="30%">
 </div>
 
 ---
