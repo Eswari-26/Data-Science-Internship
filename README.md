@@ -157,6 +157,12 @@ The internship certificate serves as an official acknowledgment of the successfu
 ## **Acknowledgments**
 
 <!-- you can add Acknowledgments over here in same syntax as below . eg trainer name , company name , role etc -->
+I would like to express my sincere gratitude to my mentor **Mr.Bhargavesh Dakka**, Data Scientist at MuSigma, for his valuable guidance, continuous support, and insightful feedback throughout the course of this project. His expertise and mentorship played a crucial role in shaping my understanding of data science concepts and their practical application in real-world scenarios.
 
+I am also deeply thankful to the [Prof. Radhakumari Challa](https://www.linkedin.com/in/prof-radhakumari-challa-a3850219b) , Executive Director and Founder - [SURE Trust](https://www.suretrustforruralyouth.com/) for providing this wonderful opportunity to work on an industry-relevant project. Their constant encouragement, structured program, and administrative support created a positive learning environment that helped me enhance both my technical and professional skills.
+
+I would like to extend my appreciation to all the organizers and faculty members involved for their cooperation and timely assistance during the project period. This experience has been highly enriching and has significantly contributed to my growth, confidence, and readiness for future professional challenges.
+
+Lastly, I am grateful to everyone who directly or indirectly supported me throughout this journey. This project has been a valuable learning experience, and I sincerely appreciate all the guidance and opportunities provided.
 - [Prof. Radhakumari Challa](https://www.linkedin.com/in/prof-radhakumari-challa-a3850219b) , Executive Director and Founder - [SURE Trust](https://www.suretrustforruralyouth.com/)
 
